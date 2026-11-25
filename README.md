@@ -8,7 +8,7 @@ Just a guy who likes breaking stuff. Can't stop looking for bugs. Sometimes I fo
 
 ---
 
-`123 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
+`124 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
 
 ---
 
@@ -39,10 +39,11 @@ Just a guy who likes breaking stuff. Can't stop looking for bugs. Sometimes I fo
 | CVE-2024-22899..03 | Vinchin Backup & Recovery        | Exploit chain                           | [Exploit](https://github.com/Chocapikk/CVE-2024-22899-to-22903-ExploitChain)                                                                                                                                                             |
 
 <details>
-<summary><b>All CVEs (123)</b></summary>
+<summary><b>All CVEs (124)</b></summary>
 
 | CVE                                              | Description                                                                                                      | Links                                                                                                                                                                                                                                       |
 | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CVE-2026-105606                                  | Custom Tables for Joomla (1.0-3.7.7): unauthenticated polyglot file upload with an attacker-chosen extension to the web-accessible tmp directory through a public submission form, an arbitrary file write under the site's domain | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105606) |
 | CVE-2026-107904                                  | Valor Apps Easy File Uploader for Joomla (1.0.0-2.9.6): unauthenticated `.phtml`/GIF polyglot upload to the web root, leading to RCE where `.phtml` is handled by PHP | [VulnCheck](https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-107904) |
 | CVE-2026-124002 to CVE-2026-124015              | 14 vulnerabilities in Copeland XWEB EVO: unauthenticated remote root command execution, OS command injection, hardcoded and deterministic credentials, authentication bypasses, configuration overwrite and account takeover - **124002, 124004, 124010 & 124014 on VulnCheck KEV** | [VulnCheck](https://www.vulncheck.com/blog/copeland-xweb-evo-unauthenticated-root) · [Blog](https://chocapikk.com/posts/2026/copeland-xweb-evo-unauthenticated-root/) |
 | CVE-2026-82509                                   | V programming language net.http stdlib (<=0.5.2, before commit 4077484): TLS certificate validation bypass, SSLConnectConfig.validate and FetchConfig.validate default to false so http.get/post/fetch complete TLS handshakes without verifying certificates in the mbedtls and OpenSSL backends, enabling on-path HTTPS interception with expired, self-signed, or wrong-hostname certificates | [Advisory](https://www.vulncheck.com/advisories/v-programming-language-net-http-tls-certificate-validation-bypass) · [GHSA](https://github.com/vlang/v/security/advisories/GHSA-7g66-88pm-6gv6) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82509) |
