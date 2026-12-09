@@ -6,6 +6,8 @@ Just a guy who likes breaking stuff. Can't stop looking for bugs. Sometimes I fo
 
 [Blog](https://chocapikk.com) · [Twitter](https://twitter.com/Chocapikk_) · [LinkedIn](https://www.linkedin.com/in/valentin-l1337/) · [Ko-fi](https://ko-fi.com/Chocapikk)
 
+Part of my exploit work at VulnCheck is public, go check out [vulncheck-oss/initial-access-community](https://github.com/vulncheck-oss/initial-access-community).
+
 ---
 
 `127 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
