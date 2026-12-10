@@ -10,7 +10,7 @@ Part of my exploit work at VulnCheck is public, go check out [vulncheck-oss/init
 
 ---
 
-`127 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
+`128 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
 
 ---
 
@@ -41,10 +41,11 @@ Part of my exploit work at VulnCheck is public, go check out [vulncheck-oss/init
 | CVE-2024-22899..03 | Vinchin Backup & Recovery        | Exploit chain                           | [Exploit](https://github.com/Chocapikk/CVE-2024-22899-to-22903-ExploitChain)                                                                                                                                                             |
 
 <details>
-<summary><b>All CVEs (127)</b></summary>
+<summary><b>All CVEs (128)</b></summary>
 
 | CVE                                              | Description                                                                                                      | Links                                                                                                                                                                                                                                       |
 | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CVE-2026-135497                                  | Xiaomi Mi Router 3 (R3), 3C (R3L), Pro (R3P) and HD (R3D): unauthenticated read of any root-owned file through an nginx `alias` traversal (`/api-third-party/download/extdisks../etc/config/account`), which discloses the administrator password hash, and the web login accepts `sha1(nonce + hash)`, so the hash is enough to log in as administrator. End-of-life products | [Advisory](https://www.vulncheck.com/advisories/xiaomi-mi-router-3-3c-pro-hd-path-traversal-via-api-third-party-download-extdisks) · [Blog](https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135497) |
 | CVE-2026-104071                                  | ACS (Agence Composants SPIP) plugin for SPIP (<4.3.7, and the 5.1.0 dev release): unauthenticated PHP file inclusion in the `wrap` action (`action/wrap.php` passes the `cadre` parameter straight to `include()` with no `securiser_action()`, `autoriser()` or path check), giving arbitrary file read and RCE as the web-server user through a `php://filter` chain | [Advisory](https://www.vulncheck.com/advisories/acs-plugin-for-spip-4.3.7-unauthenticated-php-file-inclusion-via-wrap-action) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104071) |
 | CVE-2017-20292                                   | Cerio DT-300N (CenOS 3.0 firmware through 1.1.12) and WP-300N (through 1.0.4): undocumented `operator` web account whose password falls back to `1234` in the factory configuration, with root-equivalent rights in the management interface and no field to change its password | [VulnCheck](https://www.vulncheck.com/advisories/cerio-dt-300n-cenos-3.0-firmware-through-1.1.12-default-operator-credentials) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2017-20292) |
 | CVE-2015-20131                                   | D-Link DIR-820L (rev A before 1.06B02, rev B before 2.03B01): missing authentication in the ncc2 `tftpd_ready` hook lets unauthenticated attackers start a TFTP server and download `/var/tmp/cfg.txt` with the plaintext admin credentials | [VulnCheck](https://www.vulncheck.com/advisories/d-link-dir-820l-rev-a-before-1-06b02-and-rev-b-before-2-03b01-missing-authentication-via-tftpd-ready) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2015-20131) |
