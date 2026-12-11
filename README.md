@@ -10,7 +10,7 @@ Part of my exploit work at VulnCheck is public, go check out [vulncheck-oss/init
 
 ---
 
-`128 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
+`129 CVEs` · `18 on VulnCheck KEV` · `Referenced by CERT-FR & BSI`
 
 ---
 
@@ -41,10 +41,11 @@ Part of my exploit work at VulnCheck is public, go check out [vulncheck-oss/init
 | CVE-2024-22899..03 | Vinchin Backup & Recovery        | Exploit chain                           | [Exploit](https://github.com/Chocapikk/CVE-2024-22899-to-22903-ExploitChain)                                                                                                                                                             |
 
 <details>
-<summary><b>All CVEs (128)</b></summary>
+<summary><b>All CVEs (129)</b></summary>
 
 | CVE                                              | Description                                                                                                      | Links                                                                                                                                                                                                                                       |
 | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CVE-2026-144208                                  | NETGEAR D6400 (firmware through 1.0.0.114): authentication bypass in the `upnpd` SOAP service on LAN port 5000. `sa_method_check` only compares the first 58 bytes of the `SOAPAction` value with the pre-login `ParentalControl:1#Authenticate` action, while the service and method are found by substring search, so `...#AuthenticateDeviceConfig:1#SetEnable` runs any method without a login; `SetEnable` sets `blank_state` and the web interface then serves every page without credentials. End-of-life product | [Advisory](https://www.vulncheck.com/advisories/netgear-d6400-1.0.0.114-authentication-bypass-via-upnpd-soapaction) · [NETGEAR](https://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144208) |
 | CVE-2026-135497                                  | Xiaomi Mi Router 3 (R3), 3C (R3L), Pro (R3P) and HD (R3D): unauthenticated read of any root-owned file through an nginx `alias` traversal (`/api-third-party/download/extdisks../etc/config/account`), which discloses the administrator password hash, and the web login accepts `sha1(nonce + hash)`, so the hash is enough to log in as administrator. End-of-life products | [Advisory](https://www.vulncheck.com/advisories/xiaomi-mi-router-3-3c-pro-hd-path-traversal-via-api-third-party-download-extdisks) · [Blog](https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135497) |
 | CVE-2026-104071                                  | ACS (Agence Composants SPIP) plugin for SPIP (<4.3.7, and the 5.1.0 dev release): unauthenticated PHP file inclusion in the `wrap` action (`action/wrap.php` passes the `cadre` parameter straight to `include()` with no `securiser_action()`, `autoriser()` or path check), giving arbitrary file read and RCE as the web-server user through a `php://filter` chain | [Advisory](https://www.vulncheck.com/advisories/acs-plugin-for-spip-4.3.7-unauthenticated-php-file-inclusion-via-wrap-action) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104071) |
 | CVE-2017-20292                                   | Cerio DT-300N (CenOS 3.0 firmware through 1.1.12) and WP-300N (through 1.0.4): undocumented `operator` web account whose password falls back to `1234` in the factory configuration, with root-equivalent rights in the management interface and no field to change its password | [VulnCheck](https://www.vulncheck.com/advisories/cerio-dt-300n-cenos-3.0-firmware-through-1.1.12-default-operator-credentials) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2017-20292) |
